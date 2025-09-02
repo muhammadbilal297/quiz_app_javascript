@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expertizo</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="quiz-box">
+    
+    <p>Question <span id="currentQuestion">0</span> / <span id="totalQuestionNumber">0</span></p>
+    <div id="timerDisplay"></div>
+    <div class="question" id="displayQuestion"></div>
+    <div class="options" id="displayOption"></div>
+
+    <div class="navigation">
+      
+      <button onclick="nextQuestion()">Next ➡</button>
+      
+    </div>
+
+    <div id="result"></div>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
